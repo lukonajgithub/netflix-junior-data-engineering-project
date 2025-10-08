@@ -26,9 +26,9 @@ year_summary.reset_index(drop=True, inplace=True)
 year_summary.index += 1 
 
 # Saving the results in the db
-year_summary.to_sql("netflix_year_summary", engine, if_exists="replace", index=False)
+year_summary.to_sql("transform", engine, if_exists="replace", index=False)
 
 print("Transformation complete!")
 
-# Preview the top 100
-print(year_summary.head(100))
+# Preview the top 20
+print(year_summary.head(20))
