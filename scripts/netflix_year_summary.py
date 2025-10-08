@@ -2,7 +2,7 @@ import pandas as pd
 from sqlalchemy import create_engine, text
 
 # Connect to the existing SQLite database
-engine = create_engine("sqlite:///netflix.db", echo=False)
+engine = create_engine("sqlite:///../netflix.db", echo=False)
 
 # Load the netflix_titles table into a DataFrame
 df = pd.read_sql("SELECT * FROM netflix_titles", engine)
@@ -30,5 +30,5 @@ year_summary.to_sql("netflix_year_summary", engine, if_exists="replace", index=F
 
 print("Transformation complete!")
 
-# Preview the top 5
-print(year_summary.head(5))
+# Preview the top 100
+print(year_summary.head(100))

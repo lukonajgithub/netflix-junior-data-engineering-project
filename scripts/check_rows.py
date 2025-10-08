@@ -1,7 +1,7 @@
 import pandas as pd
 from sqlalchemy import create_engine
 
-engine = create_engine("sqlite:///netflix.db")
+engine = create_engine("sqlite:///../netflix.db")
 
 df = pd.read_sql("SELECT * FROM netflix_titles LIMIT 20", engine)
 

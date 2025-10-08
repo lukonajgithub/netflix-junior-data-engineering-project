@@ -6,7 +6,8 @@ from sqlalchemy import create_engine
 st.title("📺 Netflix Data Dashboard")
 
 # Connect to the existing SQLite database
-engine = create_engine("sqlite:///netflix.db")
+engine = create_engine("sqlite:///../netflix.db")
+
 
 # Select from the db the two scripts for displaying 
 year_df = pd.read_sql("SELECT * FROM netflix_year_summary", engine)
